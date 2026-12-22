@@ -21,7 +21,7 @@ A day is a day of **your Danbooru account's time zone**, the same days Danbooru'
 Hover a month's name (tap it on a phone) for a card about that month:
 
 - the month's total, its active days, its busiest day and its daily average;
-- the change from the month before, and from **the same month a year before** when your browser already holds that year;
+- the change from the month before, with that month's own count (`▲ 145% vs October (295)`), and the same for **the same month a year before** when your browser already holds that year;
 - a small line of the month's days;
 - the year as a row of bars, a bar a month, with the year before beside it in grey when the browser holds it.
 
