@@ -1,0 +1,149 @@
+*Common to all three apps. Each part is split by app.*
+
+## Messages and what they mean
+
+### GrassApp
+
+| Message | Meaning | What to do |
+|---|---|---|
+| A spinner on the graph | The year shown is being fetched. | Wait; a year with thousands of items takes a few seconds. |
+| `Not enough activity data for … (need ≥14 active days in last 180).` | Auto-tune of the thresholds needs more recent activity. | Set the thresholds by hand. |
+| `… thresholds already match the recent activity — nothing to change.` | Auto-tune found nothing to change. | Nothing. |
+| `Scheduled auto-tune ready: … Apply for this profile?` | The auto-tune schedule you set came due. | Accept, or dismiss to keep your thresholds. |
+
+### UserAnalyticsApp
+
+On the profile page:
+
+| Message | Meaning | What to do |
+|---|---|---|
+| `Not synced yet · click 📊`, `Not fully synced` | The status line: nothing, or not everything, is stored for this user. | Click 📊. |
+| `The contribution graph is still loading. Try again in a moment` | You clicked 📊 while GrassApp was fetching. The two share one request budget. | Wait for the graph's spinner to go, then click again. |
+| `The report is still being prepared (N%). It opens when it is ready.` | A sync is running for this user. | Nothing. The report opens by itself. |
+| `Another tab is fetching this user’s posts. Open the report again when it is done.` | Another Danbooru tab is syncing the same user. One sync runs at a time. | Wait for the other tab, then open the report. |
+| `Sync incomplete — some posts could not be fetched. It will resume next time you open the report.` | Some pages failed even after retries. What was fetched is kept. | Open the report again later. |
+| `Sync failed.` | The sync stopped on an error. | Try again; if it repeats, see "Nothing works" below. |
+
+In the preview popover:
+
+| Message | Meaning | What to do |
+|---|---|---|
+| `Summary unavailable.`, `Activity unavailable.` | That part's requests failed. The other parts still show. | Close the popover and open it again. |
+| `No recent uploads to summarise.` | The user has no uploads. | Nothing. |
+
+In the dashboard:
+
+| Message | Meaning | What to do |
+|---|---|---|
+| **Data Synchronization Required** | Too many of this user's uploads are missing to show a report. | **Start Data Fetch** or **Resume Sync**. |
+| `Could not load the report` | Something the dashboard needs failed to load. | **Try again**. |
+| `Could not fetch this user's posts` | The quick sync failed. | **Try again**. |
+| `Could not load …` inside a widget | Only that widget's data failed. | **Try again** in the widget. |
+| `Updating stored posts · N%` | The one-time update of the stored posts after an update of the script. | Nothing; see [Syncing a User's Uploads](Syncing-a-Users-Uploads#the-one-time-update-after-v10). |
+| The same line saying the update could not finish | The update stopped. After three failed tries it waits a day. | Open the dashboard again later. |
+| **Full data refresh recommended** | The last full sync is more than 30 days old; old posts' scores and tags have drifted. | **🗑**, then sync again, when you want fresh numbers. |
+| `This user’s posts are being fetched right now. Reset again when that is done.` | You pressed 🗑 during a sync. | Wait for the sync, then reset. |
+| `Data cleared.` / `Failed to reset data. Check console for details.` | The result of 🗑. | For the second: reload the page and try again. |
+
+### TagAnalyticsApp
+
+| Message | Meaning | What to do |
+|---|---|---|
+| `Danbooru's rankings need a login. Log in to see this one.` | Rankings come from Danbooru's reports, which need a login. | Log in to Danbooru. |
+| `…could not return this ranking. It is fetched again on the next analysis.` | That report timed out on Danbooru's side. | Open the tag again later. |
+| `🔒 … Log in to see …` on the history or milestones | A large tag's history comes from the reports too. | Log in. |
+| `Some months of the history could not be loaded and show as 0. This report was not saved; it will be fetched again next time.` | Danbooru failed on part of the history. | Open the tag again later. |
+| `Could not load the post.` in Popular Posts | The request failed (it is not "no posts"). | 🔄 asks again. |
+| `Updating…` in the header | A kept report is shown while its fast-changing parts are refreshed. | Nothing. |
+
+### Common: settings
+
+| Message | Meaning |
+|---|---|
+| `Settings saved.` / `Settings saved. Cleaning up old data now…` | Saved. The second follows a shorter **Keep reports for**. |
+| `“Open without syncing” must be 0 or more.` and the like | The number typed is out of range; nothing was saved. |
+
+## Marks
+
+| Mark | App | Meaning |
+|---|---|---|
+| **≈** | User and tag dashboards (pies, Top Artists) | An estimate, until the exact count arrives. |
+| **—** | User and tag dashboards (pies) | Danbooru did not return this count. Asked again on a later open. |
+| **🔒** | User and tag dashboards; the layout editor | Needs a login, or (in the editor) more uploads. |
+| `⟳ Updating…` | User dashboard (the pie) | Kept values are shown while newer ones load. |
+| **NEW**, a red dot on 🧩 | User dashboard (the layout editor) | A release added a widget. |
+| Orange progress | All | Waiting out Danbooru's rate limit. It continues by itself. |
+
+## Questions
+
+### Common
+
+**Nothing appears on the page.**
+Check that your userscript manager shows the script as enabled for `danbooru.donmai.us`, then reload. The script needs four libraries, which the manager downloads from `cdn.jsdelivr.net` when it installs the script; if that download failed, install again from the official link.
+
+**Do I need a Gold account?**
+No. Everything works for a Member. Logged out, a few things are locked; [Stored Data and Requests](Stored-Data-and-Requests#logged-out) lists them by app.
+
+**Does the script send my data anywhere?**
+No. It sends requests to Danbooru only, and keeps what it fetches in your browser. It asks for no special permission from the userscript manager.
+
+**A day or a month seems off by one.**
+Days and months follow your Danbooru account's time zone, not your computer's. See [Stored Data and Requests](Stored-Data-and-Requests#time-zones).
+
+**The dashboards are dark (or light) and I want the other.**
+Set **Dashboard theme** in the report's or the tag dashboard's ⚙. Auto follows your Danbooru theme. The graph's colours are set in its own ⚙.
+
+**How do I turn the falling petals off?**
+Untick **Seasonal backdrop** in either dashboard's ⚙.
+
+**On my PC the script shows the phone layout (a 📋 button, no hover previews).**
+It follows what the browser reports about hovering. Update to v9.13 or later, which fixed this for touch-capable PCs.
+
+**I see "the stored database is a higher version than the version requested", or the data keeps resetting.**
+An old copy of the script (v5 to v8, installed from the old `AkaringoP/JavaScripts` repository) is still installed and runs beside this one. Remove it in your userscript manager. See [Installing and Updating](Installing-and-Updating#older-copies).
+
+**Storage is full.**
+The script makes room by deleting the stored uploads of the user you used longest ago, never the one on screen. To free more, see [Stored Data and Requests](Stored-Data-and-Requests#starting-over).
+
+### GrassApp
+
+**The graph opens on January, not on the current month.**
+Update to v9.13.2 or later. It happened beside Danbooru Profile Customizer, which moves the graph.
+
+**The Statistics table beside the graph looks squeezed.**
+Update to v9.12.2 or later.
+
+**A past year's total differs from Danbooru's.**
+Use **Purge Cache** in the graph's ⚙; the years are fetched again.
+
+### UserAnalyticsApp
+
+**The first open takes minutes.**
+A large account's first sync fetches every upload once. Later opens fetch only what is new. Other tabs running the script share the request rate.
+
+**The numbers differ from Danbooru's.**
+Most of the dashboard is counted from the stored posts, as of the last sync; shortly after it is drawn the dashboard catches up with recent changes. See [Syncing a User's Uploads](Syncing-a-Users-Uploads#how-fresh-the-numbers-are).
+
+**Tag Cloud or Post Performance is missing.**
+They need 100 and 300 uploads. The 🧩 editor shows 🔒 and the reason. Or you switched them off there.
+
+**The Source tab says it is waiting.**
+It needs the one-time update of the stored posts to end. See [Syncing a User's Uploads](Syncing-a-Users-Uploads#the-one-time-update-after-v10).
+
+**A click on 📊 opens a small popover, not the dashboard.**
+The account has 30 uploads or fewer: there is too little to chart, so the preview popover opens and stays.
+
+### TagAnalyticsApp
+
+**There is no chart button on the page.**
+The button appears on wiki pages (`/wiki_pages/<tag>`) and artist pages (`/artists/<id>`) only, beside the title. Check that the script is enabled, then reload.
+
+**A month shows fewer posts on Danbooru than its bar.**
+The bar counts deleted posts; Danbooru's search page hides them.
+
+**The rankings are empty or locked.**
+Logged out they are locked. Logged in, Danbooru's report can time out on a very large tag; the column says so and the next analysis asks again.
+
+## Nothing works: the diagnostic panel
+
+Add `#di_diag` to the end of the page's address and reload. A panel at the bottom of the page shows the script's version, what each app has stored, and its log; **Copy** copies all of it. Attach that to a report in the repository's [Issues](https://github.com/AkaringoP/Danbooru-Insights/issues). Remove `#di_diag` and reload to turn it off.
