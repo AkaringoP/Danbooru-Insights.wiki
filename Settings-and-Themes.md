@@ -40,7 +40,7 @@ The preview popover has its own checkbox for the thumbnails of its grid.
 
 *Both dashboards. The contribution graph is never decorated.*
 
-For two weeks each, the dashboards are decorated: a drawing at the top right and pieces falling behind the content.
+For two weeks each, the dashboards are decorated: a background in the season's colour, a drawing at the top right and pieces falling behind the content.
 
 | Season | Days |
 |---|---|
