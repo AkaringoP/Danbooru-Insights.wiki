@@ -23,7 +23,7 @@ The upload count with its daily average and busiest day, the last year's count, 
 
 ## User History
 
-When the user joined, their first and 100th uploads, and every level change since.
+When the user joined, their first and 100th uploads, and every level change since. A long list scrolls inside its card.
 
 ## Distribution (the pie)
 
@@ -65,8 +65,8 @@ The first upload and every milestone after it, with its date and score, and a **
 A bar a month, with a star on each milestone's month (the 10,000th upload's star glows). A month opens the search for its posts.
 
 - **G / S / Q / E** in the corner choose which ratings are counted. With all four on, a bar is the month's total, and the month under the pointer is shown cut by rating. A click on one keeps that rating alone; more clicks add or drop others; turning the last one off turns all four back on.
-- The line over the bars is the **running total** (**Cumulative**), on its own axis at the right. It follows the rating switches.
-- The tooltip gives the month's counts and the running total.
+- The line over the bars is the **running total** (**Cumulative**), on its own axis at the right. It follows the rating switches. Click **Cumulative** to hide the line and its axis, and again to bring them back; it is on again the next time you open the dashboard.
+- The tooltip gives the month's counts and, while its line is shown, the running total.
 
 ## Taste Timeline
 
