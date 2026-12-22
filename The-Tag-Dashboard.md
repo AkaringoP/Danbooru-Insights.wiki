@@ -20,7 +20,7 @@ A report is kept in your browser. Opening it again draws it at once and refreshe
 | **Header** | The tag, its category, when it was created and when the report was made. The NSFW switch, ⚙ and the reset button are here. |
 | **Latest**, **Trending (3d)** | The newest post and the best-scored recent one. **Trending (NSFW)** joins them while the NSFW switch is on. |
 | **Distribution** | Pies by **Status**, **Rating**, **Copyright**, **Character**, **Commentary** and **Translation**. Copyright and Character start as estimates (**≈**) and are counted exactly the first time you open their tab. |
-| **Post History** | A bar a month since the tag's first post, with the running total as a line over the bars and a star on each milestone. A month opens its posts. While the bars scroll, a strip of the whole period above them shows the part in view and moves it. |
+| **Post History** | A bar a month since the tag's first post, with the running total as a line over the bars and, along the top, a star over each milestone's month. Click **Cumulative** to hide the line and its axis, and again to bring them back. A month opens its posts. While the bars scroll, a strip of the whole period above them shows the part in view and moves it. |
 | **User Rankings** | The top ten **Uploaders** and **Approvers**: of all time, of the last year, and of the first 100 posts. |
 | **Top Artists** | On copyright and character pages: the ten artists with the most posts of the tag, with their share. Estimated first, then counted. |
 | **Popular Posts** | One post at a time: **📅 Popular this month**, **🏆 Most popular of all** or **🎲 Random** (🔄 for another), SFW or NSFW. Active posts only. |
