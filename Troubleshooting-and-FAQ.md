@@ -118,6 +118,9 @@ Use **Purge Cache** in the graph's ⚙; the years are fetched again.
 
 ### UserAnalyticsApp
 
+**On a customised profile the 📊 and the status line are huge, or lie over the card below.**
+Update to v10.0.2 or later. Danbooru Profile Customizer moves them under the user's name and enlarges them; they keep their usual size now.
+
 **The first open takes minutes.**
 A large account's first sync fetches every upload once. Later opens fetch only what is new. Other tabs running the script share the request rate.
 
