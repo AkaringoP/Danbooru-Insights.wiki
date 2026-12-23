@@ -2,6 +2,8 @@
 
 ## Messages and what they mean
 
+Messages in the corner stay 5 to 10 seconds, by their length. The time stops while the tab is in the background, and while the mouse or the keyboard is on one of them.
+
 ### GrassApp
 
 | Message | Meaning | What to do |
@@ -9,7 +11,9 @@
 | A spinner on the graph | The year shown is being fetched. | Wait; a year with thousands of items takes a few seconds. |
 | `Not enough activity data for … (need ≥14 active days in last 180).` | Auto-tune of the thresholds needs more recent activity. | Set the thresholds by hand. |
 | `… thresholds already match the recent activity — nothing to change.` | Auto-tune found nothing to change. | Nothing. |
-| `Scheduled auto-tune ready: … Apply for this profile?` | The auto-tune schedule you set came due. | Accept, or dismiss to keep your thresholds. |
+| Under the graph: `This user's activity doesn't fit the current thresholds well. Tune for this profile?` | Most active days get the same shade, and other thresholds would tell them apart. | **Apply**, or **Dismiss**: it is not asked again for 30 days for that profile and metric. |
+| Under the graph: `Scheduled auto-tune ready: … Apply for this profile?` | The auto-tune schedule you set came due. | **Apply**, or **Dismiss** to keep your thresholds until the next period. |
+| `Unable to load contribution data` in the graph's place | The year shown could not be fetched. | **Retry**, or choose another year. If Retry brings nothing back, update to v10.0.3 or later. |
 
 ### UserAnalyticsApp
 
@@ -43,7 +47,7 @@ In the dashboard:
 | The same line saying the update could not finish | The update stopped. After three failed tries it waits a day. | Open the dashboard again later. |
 | **Full data refresh recommended** | The last full sync is more than 30 days old; old posts' scores and tags have drifted. | **🗑**, then sync again, when you want fresh numbers. |
 | `This user’s posts are being fetched right now. Reset again when that is done.` | You pressed 🗑 during a sync. | Wait for the sync, then reset. |
-| `Data cleared.` / `Failed to reset data. Check console for details.` | The result of 🗑. | For the second: reload the page and try again. |
+| `Data cleared.` | 🗑 is done. | Nothing. |
 
 ### TagAnalyticsApp
 
@@ -54,6 +58,8 @@ In the dashboard:
 | `🔒 … Log in to see …` on the history or milestones | A large tag's history comes from the reports too. | Log in. |
 | `Some months of the history could not be loaded and show as 0. This report was not saved; it will be fetched again next time.` | Danbooru failed on part of the history. | Open the tag again later. |
 | `Could not load the post.` in Popular Posts | The request failed (it is not "no posts"). | 🔄 asks again. |
+| `The report is still being prepared (N%). It opens when it is ready.` | You clicked the button while the tag is being analysed. | Nothing. The report opens by itself. |
+| `Could not clear this tag’s saved report. Try again in a moment.` | 🗑 failed. | Try again; if it repeats, reload the page. |
 | `Updating…` in the header | A kept report is shown while its fast-changing parts are refreshed. | Nothing. |
 
 ### Common: settings
