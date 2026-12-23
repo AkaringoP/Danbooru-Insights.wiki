@@ -23,8 +23,8 @@ What a click on 📊 does depends on the account and on what is stored:
 | Situation | What happens |
 |---|---|
 | Everything is stored | The dashboard opens. |
-| An account of **1,200 uploads or fewer** with uploads missing | They are fetched while you watch (`Fetching posts...`), a few seconds, and the dashboard opens. |
-| A larger account with many uploads missing | **Data Synchronization Required**: press **Start Data Fetch** (or **Resume Sync**). You can close the report and the sync goes on, as long as the page stays open; 📊 shows the progress, and the report opens when it is ready. |
+| Uploads are missing (a first visit, or more new ones than **Open without syncing** allows) | They are fetched at once. The status line shows the progress, and the dashboard opens when they are stored: a few seconds for **1,200 uploads or fewer**, longer for a larger account. |
+| Many are still missing after that (the sync was cut short, or another tab is running it) | **Data Synchronization Required**: press **Resume Sync** (or **Start Data Fetch**). You can close the report and the sync goes on, as long as the page stays open. |
 | An account with 30 uploads or fewer | The [preview popover](The-Preview-Popover) opens and stays. |
 | The contribution graph is still loading | Nothing yet; try again in a moment. |
 
