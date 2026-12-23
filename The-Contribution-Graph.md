@@ -45,8 +45,10 @@ The size and place are remembered for each profile.
 | **Color Themes** | Twelve themes, six light (Light, Solarized Light, Sakura, Lavender, Ice, Aurora) and six dark (Midnight, Solarized Dark, Dracula, Ocean, Monokai, Ember). **Preview all** shows them side by side. |
 | **Grass Color** | Four palettes for the cells in each theme. Each theme remembers its own. |
 | **Set thresholds** | From how many items a cell takes the next shade, for each metric. Type them, or press the auto-tune button to set them from the user's last 180 days: a preview shows the proposed values before they apply, and **Undo** takes them back. |
-| **Auto-tune every** | Offers a new auto-tune monthly, quarterly, half-yearly or yearly. It asks before it changes anything. |
+| **Auto-tune every** | Offers a new auto-tune monthly, quarterly, half-yearly or yearly. It asks under the graph before it changes anything. |
 | **Cache Info** | **[ Show Stats ]** lists how much is stored. **Purge Cache** deletes the graph's stored data, so the years are fetched again. |
+
+When most of a user's active days get the same shade, a line under the graph offers to tune the thresholds for that profile. **Dismiss**, or **Undo** after applying, keeps it away for 30 days for that profile and metric.
 
 These settings belong to the graph only. The dashboards have their own; [Settings and Themes](Settings-and-Themes) says where.
 
