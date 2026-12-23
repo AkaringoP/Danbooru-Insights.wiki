@@ -35,7 +35,7 @@ In the dashboard:
 
 | Message | Meaning | What to do |
 |---|---|---|
-| **Data Synchronization Required** | Too many of this user's uploads are missing to show a report. | **Start Data Fetch** or **Resume Sync**. |
+| **Data Synchronization Required** | Too many of this user's uploads are still missing to show a report: a sync was cut short, or another tab is running it. | **Start Data Fetch** or **Resume Sync**. |
 | `Could not load the report` | Something the dashboard needs failed to load. | **Try again**. |
 | `Could not fetch this user's posts` | The quick sync failed. | **Try again**. |
 | `Could not load …` inside a widget | Only that widget's data failed. | **Try again** in the widget. |
