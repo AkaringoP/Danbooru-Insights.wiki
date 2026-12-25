@@ -9,7 +9,7 @@ Both dashboards and the graph work on a phone or tablet with a userscript manage
 Wherever a mouse would hover and then click, a finger taps twice:
 
 1. **The first tap shows** the item: its tooltip, card or details.
-2. **A second tap on the same item, or on its tooltip, opens it** (the search, the post). What opens on a second tap says so.
+2. **A second tap on the same item, or on its tooltip, opens it** (the search, the post). What opens on a second tap says so. In a pie slice's tooltip the picture opens its post, and the rest of the tooltip the slice's search.
 3. **A tap elsewhere, or a scroll, closes it.**
 
 This holds for the graph's cells, pie slices, months of the charts, scatter dots, tag cloud words, the tag links of At a glance, and the legends of the preview popover.
@@ -20,7 +20,7 @@ This holds for the graph's cells, pie slices, months of the charts, scatter dots
 |---|---|
 | The preview popover | Opens from a **📋** button beside 📊 (there is no hover). |
 | The dashboards | Fill the screen. Every pair of half-width widgets is stacked in one column at 768px and below, and the pie's two rows of tabs wrap as one. |
-| The browser's **Back** button | Closes an open dashboard instead of leaving the page. |
+| The browser's **Back** button | Closes an open dashboard, the preview popover or Signature Characters' whole list instead of leaving the page. |
 | Touch targets | Buttons and switches are larger. |
 | The settings popovers | Open below their ⚙, inside the screen. |
 | The layout editor | Has no map; tap **ⓘ** for a widget's card. |
