@@ -18,7 +18,7 @@ This holds for the graph's cells, pie slices, months of the charts, scatter dots
 
 | Thing | On a phone |
 |---|---|
-| The preview popover | Opens from a **📋** button beside 📊 (there is no hover). |
+| The preview popover | Opens from the **📋** button beside 📊 (a computer opens it by resting the mouse on 📊, unless its ⚙ is set to the button), and the browser's Back closes it. |
 | The dashboards | Fill the screen. Every pair of half-width widgets is stacked in one column at 768px and below, and the pie's two rows of tabs wrap as one. |
 | The browser's **Back** button | Closes an open dashboard, the preview popover or Signature Characters' whole list instead of leaving the page. |
 | Touch targets | Buttons and switches are larger. |
@@ -34,7 +34,7 @@ Everything that can be clicked can be reached with **Tab** and used with **Enter
 
 | Where | Keys |
 |---|---|
-| The status line | Tab to 📊, ⚙ or 🧩; Enter opens it. |
+| The status line | Tab to 📊, ⚙ or 🧩; Enter opens it. The preview popover has a key only as a button: set **Preview** to **By a 📋 button** in ⚙, and Tab reaches 📋 too. |
 | A dashboard or a settings popover | Opens as a dialog: Tab stays inside it, **Escape** closes it, and the focus returns to the button that opened it. |
 | Something opened inside a dashboard (a tag's uploader card, the scatter plot's post list) | Escape closes that first, not the dashboard. |
 | Tabs and switches (pie tabs, G / S / Q / E, Median, year buttons) | Enter or Space. A screen reader hears which one is pressed. |
