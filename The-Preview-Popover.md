@@ -10,11 +10,11 @@ The preview popover is a mini-report of a user that opens without syncing anythi
 | A touch screen | Tap the **📋** button beside 📊. |
 | An account with 30 uploads or fewer | A click on 📊 opens the popover and keeps it, in place of the dashboard: there is too little to chart. |
 
-It closes when the pointer leaves it, on Escape, or on a tap elsewhere.
+It closes when the pointer leaves it, on Escape, or on a tap elsewhere. On a phone the browser's **Back** button or gesture closes it too, instead of leaving the page. Closed by you, it fades out.
 
 ## The profile card
 
-The top of the popover is a card over one of the user's own best General-rated uploads (Danbooru's logo when there is none to show):
+The top of the popover is a card over one of the user's own best General-rated uploads: one of their most uploaded character alone when there is one, a `solo` one first (Danbooru's logo when there is none to show):
 
 - the user's name and how many uploads are left to their next milestone;
 - their **most uploaded character and copyright**, each a link to that search;
