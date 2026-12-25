@@ -1,8 +1,8 @@
 *Part of **UserAnalyticsApp**.*
 
-The user dashboard has eleven widgets. This page describes each, in the default order. To hide some or change the order, see [Arranging the Dashboard](Arranging-the-Dashboard).
+The user dashboard has thirteen widgets. This page describes each, in the default order. To hide some or change the order, see [Arranging the Dashboard](Arranging-the-Dashboard).
 
-Two widgets need a minimum of uploads to mean anything and are left out below it: **Tag Cloud** (100 uploads) and **Post Performance** (300).
+Three widgets need a minimum of uploads to mean anything and are left out below it: **Tag Cloud** (100 uploads), **Uploader Type** (200) and **Post Performance** (300).
 
 ## At a glance
 
@@ -14,6 +14,16 @@ Two lines that sum up **all** of the user's uploads, with no request of their ow
 - the long view: the pace of the last 30 days, the current streak, the busiest year, how the top copyright changed over the years, and a lean to weekends, one weekday or a season when there is a clear one.
 
 Wording is coloured by tone: green, amber or red.
+
+**Three lengths.** The arrow at the card's top right opens a short list: **Brief**, **Standard** or **Detailed**. The choice is yours for every profile, kept in your browser, and changing it sends nothing.
+
+| Length | What it says |
+|---|---|
+| **Brief** | One line: since when, the main copyrights and character, the counts by status, and the pace only when it has slowed or stopped. |
+| **Standard** | The two lines described above. The default. |
+| **Detailed** | Standard, plus how many artists the uploads are by and the one with the most, how often the user uploads ("active on 62% of days (about 4.3 uploads on an active day)"), and the weekend's share, the busiest weekday and the busiest season even when none stands out. |
+
+The preview popover's summary has one length whatever you choose here.
 
 **Uploader rankings.** Rest the mouse on a copyright or character link (first tap on a phone; a keyboard focus works too) for a card of that tag's uploaders: the user's share of the tag's posts, the top ten when the user is among them, otherwise the top three and the user with their neighbours. It needs a login, since it reads one of Danbooru's reports. Escape closes the card only.
 
@@ -28,6 +38,8 @@ When the user joined, their first and 100th uploads, and every level change sinc
 ## Distribution (the pie)
 
 Thirteen pie charts of the uploads, one tab each. A slice or its legend row opens the search for those posts.
+
+On the tabs of tags (Copyright, Character, Artist, Favorites, Hair length, Hair color, Breasts) a slice's tooltip shows one of the user's uploads with that tag: the best scored General-rated one. For a **character** it is an upload of that character alone, a `solo` one when there is one, so the picture shows the character the slice names and not somebody they stand beside; a character never uploaded alone has no picture. The pictures are picked again once a day, so they follow new uploads and votes. On a phone, a tap on the picture opens its post and a tap on the rest of the tooltip the search.
 
 | Tab | Slices |
 |---|---|
@@ -54,7 +66,11 @@ The Source tab, and the Artist tab's exact counts, need what v10 stores about ea
 
 ## Popular Posts
 
-One post at a time, from a menu: **🔥 Popular this week**, **🏆 Most popular of all** or **🎲 Random post**. **SFW / NSFW** chooses which posts qualify (NSFW only while **Enable NSFW** is on). Only active posts are shown.
+One post at a time, from a menu: **🔥 Popular this week**, **🏆 Most popular of all** or **🎲 Random post**. The tabs choose the rating: **G** (General) and **S** (Sensitive), and **Q** (Questionable) and **E** (Explicit) while **Enable NSFW** is on. One choice of rating holds for all three. Only active posts are shown.
+
+- **↗** beside "Popular this week" opens the search for that week's uploads of the chosen rating, best first.
+- **🔄** beside "Random post" picks another post of the chosen rating.
+- A rating without a post says so ("No Sensitive uploads in the last 7 days.").
 
 ## Milestones
 
@@ -77,6 +93,90 @@ One column a year, filled to 100% with the shares of the copyrights that were so
 - A year's shares can add up to more than 100%: a crossover post counts for each of its copyrights.
 
 It needs two years with uploads, and reads the stored posts only.
+
+## Signature Characters
+
+The pie shows which characters fill this user's uploads. This widget turns the question around: of everything Danbooru has of a character, how much did this user upload? A character with a large share is one Danbooru would hardly have without them.
+
+A character is listed in one of two groups:
+
+| Group | Condition |
+|---|---|
+| **Signature characters** | 100 uploads or more, and they are 10% or more of the character's posts on Danbooru. |
+| **Almost all theirs** | 50 uploads or more, and they are 50% or more. |
+
+A character that meets both is a signature character. Each group is in the order of uploads × share, so a character the user uploaded a lot of and Danbooru has little of from others comes first. Three rows show at first; **Show all N** opens the whole list in a window over the dashboard. It scrolls inside; ×, a click outside it, Escape or the browser's Back closes the window and leaves the dashboard open.
+
+- **The lead.** The first signature character is named at the top, with an upload of that character alone as a picture (a `solo` one when there is one), the share in a sentence, the day of the first upload and, when you are logged in, the user's place among the character's uploaders.
+- **The totals.** How many characters are in each group, and how many of the user's uploads have at least one of them.
+- **The map.** Every character with 20 uploads or more is a dot: further right the more posts it has on Danbooru, higher the larger the user's share. The tinted area is where a character is listed; the numbered dots are the rows shown above. Hover a dot (tap on a phone) for its numbers. On a phone the map opens with **Show the map**.
+- **Copyright** and **Artist** tabs appear when the user has such tags in a group, counted the same way.
+- A tag's link opens the user's uploads of it; hover it (tap once on a phone) for the tag's top uploaders, as in At a glance.
+
+Good to know:
+
+- Deleted uploads count, on both sides: Danbooru's post count of a tag includes its deleted posts.
+- A costume or variant tag of a character (and a part of a larger series) is left out; its posts are counted under the tag it belongs to.
+- When no character meets a condition, the widget says so and names the closest one.
+- It reads the stored posts, so it needs synced uploads. The characters' post counts are asked from Danbooru after the dashboard is drawn (`Counting…`), and kept for a day.
+
+## Uploader Type
+
+How this user uploads, as one of four types. It needs 200 uploads.
+
+The uploads are read by two measures:
+
+| Measure | For franchise uploads | For original uploads |
+|---|---|---|
+| **Focus** | The share of the uploads with the most uploaded copyright. | The share by the most uploaded artist. |
+| **Rare** | The share with a character of fewer than 100 posts on Danbooru. | The share by an artist of fewer than 50 posts. |
+
+Franchise uploads are those without the `original` copyright; original uploads are the rest, where a copyright or a character says nothing, so they are read by their artists. Each kind has a chart of its own and needs 100 uploads to have one. With both, the tabs at the top (**Franchise · 79%**, **Original · 21%**) change the chart, and the kind with more uploads is shown first.
+
+The middle of each measure, among the uploaders compared, cuts the chart in four:
+
+| Type | Focus | Rare |
+|---|---|---|
+| **Explorer** | Many copyrights (or artists) | Many rare |
+| **Archivist** | One | Many rare |
+| **Curator** | Many | Few rare |
+| **Devotee** | One | Few rare |
+
+- **The sentence** names the type and says where the user stands on each measure. A measure near the middle (within 8 points) is said to be so, with the type across the line: "Similar to a Devotee, but slightly less focused on one artist."
+- **The chart.** Each dot is an uploader; a larger dot uploaded more that year. The user's own dot is ringed and named, and their quarter is tinted. **Color all** tints all four quarters and gives every dot its user level's colour. Under the chart, each level is a switch: point at one (or click it) to pick out its dots.
+- **Point at a dot** for the uploader's name, level, type and numbers; a click opens their profile in a new tab. On a phone a tap shows it and a second tap opens it; where dots lie close together a tap lists them.
+- **Similar uploaders** lists up to three uploaders of the same type who stand closest to the user on the chart, with their uploads that year and their numbers to compare. Their names are links to their profiles.
+
+Who the user is compared with:
+
+- Everybody who uploaded 200 posts or more in a recent year (and 100 of a kind for that kind's chart). The numbers are built into the script and renewed with its releases, so the chart sends nothing but one request for the names.
+- The user's own uploads are counted **of all time**; the others' are of that year.
+- **Deleted and banned uploads are not counted**, for anyone.
+- 120 of the uploaders are drawn on each chart, a different draw at each open. The user's place and type come from all of them, so a draw changes nobody's type.
+
+Good to know:
+
+- It reads the stored posts, so it needs synced uploads. The characters' and artists' post counts are asked from Danbooru after the dashboard is drawn (`Counting…`) and kept for a day.
+- Original uploads need the artists that v10 stores with each post; until the stored posts are updated, the widget says they are still to be read.
+- A user whose kinds are both under 100 counted uploads has no chart; the widget says what it takes.
+
+### Not being drawn on other people's charts
+
+If you are one of the uploaders compared, your dot (with your name, on a hover) can appear on other people's charts. To be left out:
+
+1. Open **your own** dashboard. Under the chart's note is a line with **Ask by DMail**.
+2. It opens Danbooru's own DMail form, filled in and addressed to the script's author. Press **Send**. The script sends nothing by itself; the DMail is the request, and only your account can send it.
+3. It takes effect with the script's **next release**: the list of who is drawn is part of the script.
+
+What being left out does and does not do:
+
+| | |
+|---|---|
+| **Does** | Your dot and name are no longer drawn on anyone's chart or listed among Similar uploaders. |
+| **Does not** | Change the middles and the types: you are still counted, without a name, among the uploaders the lines are drawn from. |
+| **Does not** | Hide your own dashboard. Anyone who opens your profile and syncs your uploads still sees your type: that is counted from your uploads, which Danbooru shows to everyone. |
+
+To be drawn again, send the author a DMail saying so. That too takes effect with the next release.
 
 ## Created Tags
 
