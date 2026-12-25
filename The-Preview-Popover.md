@@ -6,22 +6,30 @@ The preview popover is a mini-report of a user that opens without syncing anythi
 
 | Where | How |
 |---|---|
-| A computer | Rest the mouse on the **📊** beside the user's name. Move onto the popover to keep it open. |
-| A touch screen | Tap the **📋** button beside 📊. |
-| An account with 30 uploads or fewer | A click on 📊 opens the popover and keeps it, in place of the dashboard: there is too little to chart. |
+| A computer | Rest the mouse on **📊** for a moment. Or set it to a button: in the status line's **⚙**, **Preview → Open the preview → By a 📋 button** puts a **📋** beside ⚙ and 🧩, and the mouse on 📊 then opens nothing. |
+| A phone or tablet | Tap the **📋** button on the status line beside 📊 (after ⚙ and 🧩). |
+| An account with 30 uploads or fewer | A click on 📊 opens the popover too, in place of the dashboard: there is too little to chart. |
 
-It closes when the pointer leaves it, on Escape, or on a tap elsewhere. On a phone the browser's **Back** button or gesture closes it too, instead of leaving the page. Closed by you, it fades out.
+The popover loads before it shows: the status line says how far it is ("Loading preview · 2/4") and the popover opens once everything in it is ready. If that takes longer than 15 seconds it opens with what it has.
+
+How it closes depends on how it opened:
+
+- **By the mouse resting on 📊**: it stays while the mouse is on 📊 or on the popover and fades out when it leaves both. Moving away while it still loads gives it up; what was loaded is kept, so the next try is quicker.
+- **By 📋, or by 📊 on a small account**: it stays until you close it with Escape or a click or tap elsewhere. On a phone the browser's **Back** button or gesture closes it too, instead of leaving the page.
+
+> Before v10.2.1 the popover came up at once and filled in piece by piece.
 
 ## The profile card
 
-The top of the popover is a card over one of the user's own best General-rated uploads: one of their most uploaded character alone when there is one, a `solo` one first (Danbooru's logo when there is none to show):
+The top of the popover is a card over a picture: one of the user's own best General-rated uploads of their signature character alone, a `solo` one first. A user without a signature character gets Danbooru's logo:
 
 - the user's name and how many uploads are left to their next milestone;
-- their **most uploaded character and copyright**, each a link to that search;
-- a bar of their uploads by **rating**, and the share that is **deleted**;
+- their **signature character** and their **most uploaded copyright**, each a link to that search. The signature character is the first of [Signature Characters](Dashboard-Widgets#signature-characters): the one whose posts on Danbooru are in large part this user's. It is there before you sync the user's uploads too. A user without one gets their most uploaded character, and the line then reads "Most uploaded" for both;
+- a bar of their uploads by **rating**;
+- **how much of the signature character is theirs**: their uploads out of all of the character's posts on Danbooru, in percent and in numbers. Without a signature character, the share of their uploads that is their most uploaded copyright ("≈" when it is an estimate, for a user of more than 5,000 uploads you have not synced);
 - a small line of their **uploads a month**, from their first upload to now.
 
-For a user whose uploads are synced in your browser, the card is counted from those and sends one request, for the picture. Otherwise it asks Danbooru. Logged out, the monthly line says it needs a login: Danbooru's reports do.
+For a user whose uploads are synced in your browser, the card is counted from those and sends one request at most, for the picture, and up to four more for the characters' post counts when the dashboard has not been opened that day. Otherwise it asks Danbooru. Logged out, the monthly line says it needs a login: Danbooru's reports do.
 
 ## At a glance
 
