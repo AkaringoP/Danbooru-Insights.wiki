@@ -18,11 +18,23 @@ None. The script uses no userscript-manager API (`@grant none`): it cannot read 
 
 ## Checking your version
 
-Your userscript manager's script list shows the version, and so does the foot of each dashboard. This manual says which version it describes at the foot of every page.
+Your userscript manager's script list shows the version, and so do the foot of each dashboard and the **Version** section at the end of both dashboards' ⚙ settings. This manual says which version it describes at the foot of every page.
 
 ## Updating
 
 Your userscript manager checks for new versions on its own schedule and installs them from the same official link. To update right away, use the manager's "check for updates" command, or open the install link again and confirm. Reload any open Danbooru tabs afterwards.
+
+### The update notice
+
+When a newer version is out, the **⚙** on a profile's status line and in the tag dashboard's header carries a **red dot**, and the Version section of its settings says so:
+
+| It shows | Meaning |
+|---|---|
+| **Danbooru Insights 10.2.1 · Up to date** | The last check found nothing newer. |
+| **Version X is available.** | **Install X** opens the official install link in a new tab, where your userscript manager asks to install it; reload the Danbooru page afterwards. **What's new** opens that release's section of the CHANGELOG on GitHub. |
+| Only the version | No check has come back yet. |
+
+How it knows: the script cannot ask GitHub (Danbooru lets a page fetch from Danbooru only), so it reads the first post of the script's [forum topic](https://danbooru.donmai.us/forum_posts/417969), whose **Latest edits** section names the newest release. That is one request to Danbooru a day. A release shows up here once it is written there, so a fix may reach you through your userscript manager before the notice does.
 
 What changed in each version is in the [CHANGELOG](https://github.com/AkaringoP/Danbooru-Insights/blob/main/CHANGELOG.md).
 
