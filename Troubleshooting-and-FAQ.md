@@ -102,8 +102,14 @@ Set **Dashboard theme** in the report's or the tag dashboard's ⚙. Auto follows
 **How do I turn the falling petals off?**
 Untick **Seasonal backdrop** in either dashboard's ⚙.
 
-**On my PC the script shows the phone layout (a 📋 button, no hover previews).**
-It follows what the browser reports about hovering. Update to v9.13 or later, which fixed this for touch-capable PCs.
+**On my PC the script shows the phone layout (things open on a tap, a second tap follows a link).**
+It follows what the browser reports about hovering. Update to v9.13 or later, which fixed this for touch-capable PCs. A **📋** button on a computer is no sign of it since v10.2.1: it is there when ⚙'s **Preview** is set to it.
+
+**The preview popover takes a moment to appear, and the status line says "Loading preview".**
+Since v10.2.1 it loads before it shows, so that it opens whole. See [The Preview Popover](The-Preview-Popover#opening-it).
+
+**I would rather click than hover to open the preview popover.**
+In the status line's ⚙, set **Preview → Open the preview** to **By a 📋 button**. The popover then stays open until you close it.
 
 **I see "the stored database is a higher version than the version requested", or the data keeps resetting.**
 An old copy of the script (v5 to v8, installed from the old `AkaringoP/JavaScripts` repository) is still installed and runs beside this one. Remove it in your userscript manager. See [Installing and Updating](Installing-and-Updating#older-copies).
