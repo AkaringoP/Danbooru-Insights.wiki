@@ -67,6 +67,7 @@ The **⚙** on the status line. Nothing changes until you press **Save**; **Canc
 |---|---|---|
 | **Open without syncing** | 5 uploads | The report opens at once while no more than this many uploads are missing. With more missing, it syncs first. An account of 1,200 uploads or fewer always syncs first. Raise it if you would rather see a slightly old report than wait. |
 | **Refresh counts after** | 10 minutes | Opening the dashboard asks Danbooru again for post counts older than this. |
+| **Open the preview** (a computer only) | By resting the mouse on 📊 | How [the preview popover](The-Preview-Popover#opening-it) opens: by the mouse resting on 📊, or by a 📋 button on the status line, which a keyboard reaches and whose popover stays open until closed. A phone always has the button. |
 | **Dashboard theme**, **Seasonal backdrop** | Auto, on | Shared with the tag dashboard: [Settings and Themes](Settings-and-Themes). |
 
 ## The widgets
