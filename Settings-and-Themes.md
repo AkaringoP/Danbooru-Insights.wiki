@@ -7,10 +7,10 @@ Each app has its own settings popover, opened by a **⚙**. This page says where
 | App | Its ⚙ is | Holds | Described in |
 |---|---|---|---|
 | **GrassApp** | In the contribution graph | Colour theme, grass colour, thresholds, auto-tune schedule, cache. | [The Contribution Graph](The-Contribution-Graph#settings-the-graphs-) |
-| **UserAnalyticsApp** | On the profile's status line, beside 🧩 | **Open without syncing**, **Refresh counts after**, and the shared look below. | [The User Dashboard](The-User-Dashboard#settings-the-reports-) |
+| **UserAnalyticsApp** | On the profile's status line, beside 🧩 | **Open without syncing**, **Refresh counts after**, **Open the preview** (a computer only), and the shared look below. | [The User Dashboard](The-User-Dashboard#settings-the-reports-) |
 | **TagAnalyticsApp** | In the tag dashboard's header | **Keep reports for**, **Analyze again after**, **Refresh counts after**, and the shared look below. | [The Tag Dashboard](The-Tag-Dashboard#settings-the-dashboards-) |
 
-In the last two, nothing changes until you press **Save**; **Cancel** or Escape leaves everything as it was.
+In the last two, nothing changes until you press **Save**; **Cancel** or Escape leaves everything as it was. Both end with a **Version** section; see [Installing and Updating](Installing-and-Updating#the-update-notice).
 
 ## Shared by both dashboards
 
@@ -30,8 +30,9 @@ This is separate from the **graph's** twelve colour themes, which only colour th
 
 A checkbox in each dashboard's header, off by default. While it is on:
 
-- the user dashboard's pie gets its **Breasts** tab, and Popular Posts its **NSFW** choice;
-- the tag dashboard shows **Trending (NSFW)** and lets Popular Posts pick NSFW posts;
+- the user dashboard's pie gets its **Breasts** tab;
+- Popular Posts, on both dashboards, gets its **Q** and **E** tabs beside G and S;
+- the tag dashboard shows **Trending (NSFW)**;
 - NSFW thumbnails are shown.
 
 The preview popover has its own checkbox for the thumbnails of its grid.
