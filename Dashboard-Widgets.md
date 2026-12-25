@@ -88,7 +88,7 @@ A bar a month, with a star on each milestone's month (the 10,000th upload's star
 
 One column a year, filled to 100% with the shares of the copyrights that were some year's top three; everything else is Others. The switch changes it to characters.
 
-- Pick a year under the columns for its top three, its upload count and its best-scored upload.
+- Pick a year under the columns to read about it, by the kind the switch shows: its upload count and how many different copyright (or character) tags they have, its top three, the ones whose share of the uploads **clearly rose from the year before** ("Up from 2025", with the share then and now: up by five points or more, or by one or more and at least doubled; left out of a year without one), and its best-scored upload.
 - Hover a legend item to pick out its series; its link opens the search.
 - A year's shares can add up to more than 100%: a crossover post counts for each of its copyrights.
 
