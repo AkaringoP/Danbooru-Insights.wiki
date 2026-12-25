@@ -33,7 +33,7 @@ A first sync of an account with tens of thousands of uploads takes a couple of m
 ## The header
 
 - **Analytics Dashboard** and the user's name, in the colour of their level.
-- **Enable NSFW**: off by default. On, the pie gets its Breasts tab and Popular Posts its NSFW choice, and NSFW thumbnails show.
+- **Enable NSFW**: off by default. On, the pie gets its Breasts tab and Popular Posts its **Q** and **E** tabs, and NSFW thumbnails show.
 - **🗑** deletes everything stored about this user's uploads, after asking. The next open syncs from the start.
 - **Full data refresh recommended** appears when the last full sync is more than 30 days old: scores and tags of old posts drift. Use 🗑 and sync again to refresh them.
 - `Updating stored posts · 40%` appears while the script updates what it keeps about each post (once after an update of the script that needs more; see [Syncing a User's Uploads](Syncing-a-Users-Uploads#the-one-time-update-after-v10)).
@@ -71,8 +71,8 @@ The **⚙** on the status line. Nothing changes until you press **Save**; **Canc
 
 ## The widgets
 
-The dashboard is a list of eleven widgets, in this order unless you [arrange them](Arranging-the-Dashboard) otherwise:
+The dashboard is a list of thirteen widgets, in this order unless you [arrange them](Arranging-the-Dashboard) otherwise:
 
-At a glance · Uploads · User History · Distribution (the pie) · Popular Posts · Milestones · Monthly Activity · Taste Timeline · Created Tags · Tag Cloud · Post Performance
+At a glance · Uploads · User History · Distribution (the pie) · Popular Posts · Milestones · Monthly Activity · Taste Timeline · Signature Characters · Uploader Type · Created Tags · Tag Cloud · Post Performance
 
 Each is described in [Dashboard Widgets](Dashboard-Widgets).
