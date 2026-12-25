@@ -150,7 +150,9 @@ The middle of each measure, among the uploaders compared, cuts the chart in four
 Who the user is compared with:
 
 - Everybody who uploaded 200 posts or more in a recent year (and 100 of a kind for that kind's chart). The numbers are built into the script and renewed with its releases, so the chart sends nothing but one request for the names.
-- The user's own uploads are counted **of all time**; the others' are of that year.
+- The user's own uploads are counted **over the same year**, so they stand on their own chart where others see their dot. The line under the type gives the days ("Uploads from 2025-12-18 to 2026-12-17."), and the link to the most uploaded copyright or artist searches those days.
+- A user with under 100 uploads of either kind in that year is placed by **all of their uploads** instead, and the line says so ("Uploads of all time: there are too few from …").
+- Before v10.2.2 the user was always counted of all time, so a similar uploader's own dashboard could show another type.
 - **Deleted and banned uploads are not counted**, for anyone.
 - 120 of the uploaders are drawn on each chart, a different draw at each open. The user's place and type come from all of them, so a draw changes nobody's type.
 
@@ -158,7 +160,7 @@ Good to know:
 
 - It reads the stored posts, so it needs synced uploads. The characters' and artists' post counts are asked from Danbooru after the dashboard is drawn (`Counting…`) and kept for a day.
 - Original uploads need the artists that v10 stores with each post; until the stored posts are updated, the widget says they are still to be read.
-- A user whose kinds are both under 100 counted uploads has no chart; the widget says what it takes.
+- A user whose kinds are both under 100 uploads, of all time too, has no chart; the widget says what it takes.
 
 ### Not being drawn on other people's charts
 
