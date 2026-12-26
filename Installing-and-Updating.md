@@ -30,7 +30,7 @@ When a newer version is out, the **⚙** on a profile's status line and in the t
 
 | It shows | Meaning |
 |---|---|
-| **Danbooru Insights 10.2.2 · Up to date** | The last check found nothing newer. |
+| **Danbooru Insights 10.3.0 · Up to date** | The last check found nothing newer. |
 | **Version X is available.** | **Install X** opens the official install link in a new tab, where your userscript manager asks to install it; reload the Danbooru page afterwards. **What's new** opens that release's section of the CHANGELOG on GitHub. |
 | Only the version | No check has come back yet. |
 
