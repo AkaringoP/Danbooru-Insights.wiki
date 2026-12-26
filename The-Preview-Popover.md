@@ -50,11 +50,11 @@ A user with a **signature** character can have up to three badges under the line
 |---|---|
 | Crown, **Major** | The signature character has 10,000 posts or more on Danbooru. |
 | Star, **500+** to **10K+** | How many uploads of the signature character the user has. |
-| Two heads, **5+** to **100+** | How many signature characters the user has. |
+| Two heads, **5+** to **100+** | How many candidates for signature character the user has: characters with 100 uploads or more that are 10% or more of the character's posts on Danbooru. |
 
-Only the character named on the card counts for the first two, however many signature characters the user has. The star and the heads share seven tiers, each with its own colours, and from Platinum on an effect:
+The signature character is the one named on the card. Only that one counts for the crown and the star, however many candidates there are. The star and the heads share seven tiers, each with its own colours, and from Platinum on an effect:
 
-| Tier | Uploads | Characters | Effect |
+| Tier | Uploads | Candidates | Effect |
 |---|---|---|---|
 | Bronze | 500 | 5 | |
 | Silver | 1,000 | 10 | |
@@ -66,7 +66,7 @@ Only the character named on the card counts for the first two, however many sign
 
 Hover a badge, or tap it on a phone, for the exact number and what the next tier takes. With your system's "reduce motion" setting on, the badges stand still.
 
-The heads are missing for a user of more than 5,000 uploads you have not synced: how many signature characters they have is not known until you do.
+The heads are missing for a user of more than 5,000 uploads you have not synced: how many candidates they have is not known until you do.
 
 > Badges are new in v10.3.0.
 
