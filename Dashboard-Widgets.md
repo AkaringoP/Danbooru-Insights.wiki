@@ -102,22 +102,40 @@ A character is listed in one of two groups:
 
 | Group | Condition |
 |---|---|
-| **Signature characters** | 100 uploads or more, and they are 10% or more of the character's posts on Danbooru. |
+| **Signature characters** | 100 uploads or more, and they are 10% or more of the character's posts on Danbooru. A character with more than 1,000 posts needs a smaller share (below). |
 | **Almost all theirs** | 50 uploads or more, and they are 50% or more. |
+
+The more posts a character has, the smaller the share it takes, since a tenth of a very large tag is out of anybody's reach. Above 1,000 posts the 10% is divided by one more for each tenfold:
+
+| Posts on Danbooru | Share needed | Uploads that is |
+|---|---|---|
+| up to 1,000 | 10% | 100 |
+| 10,000 | 5% | 500 |
+| 100,000 | 3.3% | 3,333 |
+| 1,000,000 | 2.5% | 25,000 |
+
+A larger tag still takes more uploads than a smaller one, never fewer.
 
 A character that meets both is a signature character. Each group is in the order of uploads × share, so a character the user uploaded a lot of and Danbooru has little of from others comes first. Three rows show at first; **Show all N** opens the whole list in a window over the dashboard. It scrolls inside; ×, a click outside it, Escape or the browser's Back closes the window and leaves the dashboard open.
 
 - **The lead.** The first signature character is named at the top, with an upload of that character alone as a picture (a `solo` one when there is one), the share in a sentence, the day of the first upload and, when you are logged in, the user's place among the character's uploaders.
 - **The totals.** How many characters are in each group, and how many of the user's uploads have at least one of them.
-- **The map.** Every character with 20 uploads or more is a dot: further right the more posts it has on Danbooru, higher the larger the user's share. The tinted area is where a character is listed; the numbered dots are the rows shown above. Hover a dot (tap on a phone) for its numbers. On a phone the map opens with **Show the map**.
-- **Copyright** and **Artist** tabs appear when the user has such tags in a group, counted the same way.
+- **The map.** Every character with 20 uploads or more is a dot: further right the more posts it has on Danbooru, higher the larger the user's share. The tinted area is where a character is listed (its edge falls to the right of 1,000 posts, as the share needed does); the numbered dots are the rows shown above. Hover a dot (tap on a phone) for its numbers. On a phone the map opens with **Show the map**.
+- **Copyright** and **Artist** tabs appear when the user has such tags in a group, counted the same way. The copyright `original` is never listed: it is no franchise. It stays a dot on the map.
 - A tag's link opens the user's uploads of it; hover it (tap once on a phone) for the tag's top uploaders, as in At a glance.
+
+### The main character
+
+When no character is in either group, the **Character** tab shows the user's main character instead: the one they upload most, when it makes up 15% or more of their uploads, with 100 uploads or more. Hardly anybody uploads enough of a character as popular as Hatsune Miku to be listed (about 3% of some 150,000 posts), however many of their own uploads she is, so the share given here is of the user's uploads and not of the character's posts. The [profile card](The-Preview-Popover#which-character-is-shown) shows the same character.
+
+With no main character either, the widget says what it takes and names the closest one.
+
+> Before v10.2.3 there was no main character here. Before v10.4.0 a signature character took 10% of its posts whatever its size, and `original` could be listed.
 
 Good to know:
 
 - Deleted uploads count, on both sides: Danbooru's post count of a tag includes its deleted posts.
 - A costume or variant tag of a character (and a part of a larger series) is left out; its posts are counted under the tag it belongs to.
-- When no character meets a condition, the widget says so and names the closest one.
 - It reads the stored posts, so it needs synced uploads. The characters' post counts are asked from Danbooru after the dashboard is drawn (`Counting…`), and kept for a day.
 
 ## Uploader Type
