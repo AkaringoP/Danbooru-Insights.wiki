@@ -4,6 +4,7 @@
 
 - A userscript manager: [Tampermonkey](https://www.tampermonkey.net/) (recommended) or Violentmonkey.
 - A current browser. It is tested with Tampermonkey on Chrome, Edge, Whale and Firefox.
+- In Firefox, v10.5.2 or later. Some Firefox set-ups run a userscript in a sandbox, apart from Danbooru's page, and earlier versions did not work there.
 - A Danbooru account is not required, but a few things need you to be logged in (rankings, a large tag's history, some pie slices).
 
 The script runs on profile pages (`/users/…`, `/profile`), wiki pages and artist pages of `donmai.us`.
@@ -30,7 +31,7 @@ When a newer version is out, the **⚙** on a profile's status line and in the t
 
 | It shows | Meaning |
 |---|---|
-| **Danbooru Insights 10.5.1 · Up to date** | The last check found nothing newer. |
+| **Danbooru Insights 10.5.2 · Up to date** | The last check found nothing newer. |
 | **Version X is available.** | **Install X** opens the official install link in a new tab, where your userscript manager asks to install it; reload the Danbooru page afterwards. **What's new** opens that release's section of the CHANGELOG on GitHub. |
 | Only the version | No check has come back yet. |
 
