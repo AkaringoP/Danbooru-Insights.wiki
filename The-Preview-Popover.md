@@ -21,13 +21,54 @@ How it closes depends on how it opened:
 
 ## The profile card
 
-The top of the popover is a card over a picture: one of the user's own best General-rated uploads of their signature character alone, a `solo` one first. A user without a signature character gets Danbooru's logo:
+The top of the popover is a card over a picture: one of the user's own best General-rated uploads of their signature or main character alone, a `solo` one first. A user with neither, or without such an upload of their main character, gets Danbooru's logo:
 
 - the user's name and how many uploads are left to their next milestone;
-- their **signature character** and their **most uploaded copyright**, each a link to that search. The signature character is the first of [Signature Characters](Dashboard-Widgets#signature-characters): the one whose posts on Danbooru are in large part this user's. It is there before you sync the user's uploads too. A user without one gets their most uploaded character, and the line then reads "Most uploaded" for both;
+- **their character** and the work the character is from, each a link to the user's uploads of it (see below);
 - a bar of their uploads by **rating**;
-- **how much of the signature character is theirs**: their uploads out of all of the character's posts on Danbooru, in percent and in numbers. Without a signature character, the share of their uploads that is their most uploaded copyright ("≈" when it is an estimate, for a user of more than 5,000 uploads you have not synced);
+- **how much the character is theirs**. For a signature character, their uploads out of all of the character's posts on Danbooru, in percent and in numbers. For a main character, the share of the user's uploads that are of the character; without either, the share that is their most uploaded copyright ("≈" when it is an estimate, for a user of more than 5,000 uploads you have not synced);
+- **badges** for their signature character, when they have earned any (see below);
 - a small line of their **uploads a month**, from their first upload to now.
+
+### Which character is shown
+
+| The line says | When |
+|---|---|
+| **Signature** | The first of [Signature Characters](Dashboard-Widgets#signature-characters): the character whose posts on Danbooru are in large part this user's. |
+| **Main character** | The user has no signature character, but one makes up 15% or more of their uploads, with 100 uploads or more. Nobody uploads a tenth of the posts of a character as popular as Hatsune Miku, however many of their own uploads she is. [Signature Characters](Dashboard-Widgets#the-main-character) shows the same one. |
+| **Most uploaded** | Neither: the character and the copyright they upload most. |
+
+The work beside a signature or main character is the copyright on most of the user's uploads of that character, and the part of a series rather than the series when both are on them ("Firefly · honkai: star rail"). It is all there before you sync the user's uploads too.
+
+> Before v10.2.3 there was no main character, and the copyright beside a signature character was the one the user uploads most.
+
+### Badges
+
+A user with a **signature** character can have up to three badges under the lines about them. A main character earns none.
+
+| Badge | What it is for |
+|---|---|
+| Crown, **Major** | The signature character has 10,000 posts or more on Danbooru. |
+| Star, **500+** to **10K+** | How many uploads of the signature character the user has. |
+| Two heads, **5+** to **100+** | How many signature characters the user has. |
+
+Only the character named on the card counts for the first two, however many signature characters the user has. The star and the heads share seven tiers, each with its own colours, and from Platinum on an effect:
+
+| Tier | Uploads | Characters | Effect |
+|---|---|---|---|
+| Bronze | 500 | 5 | |
+| Silver | 1,000 | 10 | |
+| Gold | 2,000 | 20 | |
+| Platinum | 3,000 | 30 | A bright rim |
+| Emerald | 5,000 | 50 | A rim and a glow |
+| Diamond | 7,000 | 70 | A glow, and a colour that flows through it |
+| Master | 10,000 | 100 | The same, the glow breathing, with embers rising |
+
+Hover a badge, or tap it on a phone, for the exact number and what the next tier takes. With your system's "reduce motion" setting on, the badges stand still.
+
+The heads are missing for a user of more than 5,000 uploads you have not synced: how many signature characters they have is not known until you do.
+
+> Badges are new in v10.3.0.
 
 For a user whose uploads are synced in your browser, the card is counted from those and sends one request at most, for the picture, and up to four more for the characters' post counts when the dashboard has not been opened that day. Otherwise it asks Danbooru. Logged out, the monthly line says it needs a login: Danbooru's reports do.
 
