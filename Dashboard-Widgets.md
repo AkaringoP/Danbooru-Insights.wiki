@@ -121,7 +121,7 @@ A character that meets both is a signature character. Each group is in the order
 - **The lead.** The first signature character is named at the top, with an upload of that character alone as a picture (a `solo` one when there is one), the share in a sentence, the day of the first upload and, when you are logged in, the user's place among the character's uploaders.
 - **The totals.** How many characters are in each group, and how many of the user's uploads have at least one of them.
 - **The map.** Every character with 20 uploads or more is a dot: further right the more posts it has on Danbooru, higher the larger the user's share. The tinted area is where a character is listed (its edge falls to the right of 1,000 posts, as the share needed does); the numbered dots are the rows shown above. Hover a dot (tap on a phone) for its numbers. On a phone the map opens with **Show the map**.
-- **Copyright** and **Artist** tabs appear when the user has such tags in a group, counted the same way. The copyright `original` is never listed: it is no franchise. It stays a dot on the map.
+- **Copyright** and **Artist** tabs appear when the user has such tags in a group, counted the same way. The copyright `original` follows the same rule: with some 1.66 million posts it takes about 39,000 uploads, so few users have it.
 - A tag's link opens the user's uploads of it; hover it (tap once on a phone) for the tag's top uploaders, as in At a glance.
 
 ### The main character
@@ -130,7 +130,7 @@ When no character is in either group, the **Character** tab shows the user's mai
 
 With no main character either, the widget says what it takes and names the closest one.
 
-> Before v10.2.3 there was no main character here. Before v10.4.0 a signature character took 10% of its posts whatever its size, and `original` could be listed.
+> Before v10.2.3 there was no main character here. Before v10.4.0 a signature character took 10% of its posts whatever its size, and `original` could be listed; from v10.4.0 until v10.5.1 it was not.
 
 Good to know:
 
