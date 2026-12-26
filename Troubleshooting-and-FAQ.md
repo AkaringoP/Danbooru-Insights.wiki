@@ -87,6 +87,9 @@ In the dashboard:
 **Nothing appears on the page.**
 Check that your userscript manager shows the script as enabled for `danbooru.donmai.us`, then reload. The script needs four libraries, which the manager downloads from `cdn.jsdelivr.net` when it installs the script; if that download failed, install again from the official link.
 
+**In Firefox the graph says "Unable to load contribution data" and nothing loads.**
+Update to v10.5.2 or later. Some Firefox set-ups run the script in a sandbox, apart from Danbooru's page, and earlier versions did not work there. The diagnostic panel (below) says which it is, on its **Runs in** line.
+
 **Do I need a Gold account?**
 No. Everything works for a Member. Logged out, a few things are locked; [Stored Data and Requests](Stored-Data-and-Requests#logged-out) lists them by app.
 
@@ -133,6 +136,9 @@ Use **Purge Cache** in the graph's ⚙; the years are fetched again.
 **On a customised profile the 📊 and the status line are huge, or lie over the card below.**
 Update to v10.0.2 or later. Danbooru Profile Customizer moves them under the user's name and enlarges them; they keep their usual size now.
 
+**In Firefox the first sync stays at "Preparing report".**
+Update to v10.5.2 or later. Earlier versions waited there until Firefox's question about storing data was answered.
+
 **The first open takes minutes.**
 A large account's first sync fetches every upload once. Later opens fetch only what is new. Other tabs running the script share the request rate.
 
@@ -161,4 +167,16 @@ Logged out they are locked. Logged in, Danbooru's report can time out on a very 
 
 ## Nothing works: the diagnostic panel
 
-Add `#di_diag` to the end of the page's address and reload. A panel at the bottom of the page shows the script's version, what each app has stored, and its log; **Copy** copies all of it. Attach that to a report in the repository's [Issues](https://github.com/AkaringoP/Danbooru-Insights/issues). Remove `#di_diag` and reload to turn it off.
+Add `#di_diag` to the end of the page's address and reload. A panel at the bottom of the page shows the script's version, your set-up, what each app has stored, and its log. **Copy** reads everything again and copies it; if the button then says **Tap to copy**, press it once more. Attach that to a report in the repository's [Issues](https://github.com/AkaringoP/Danbooru-Insights/issues). Remove `#di_diag` and reload to turn it off.
+
+The lines about your set-up, in the System section:
+
+| Line | What it says |
+|---|---|
+| **Script manager** | The userscript manager and its version, when it tells the script. |
+| **Runs in** | `page`, or `sandbox` when the browser runs the script apart from Danbooru's page (some Firefox set-ups). |
+| **Libraries** | The four libraries the script found, with their versions. `MISSING` means one did not load: install the script again from the official link. |
+| **Requests** | The result of one test request to Danbooru, and whether it went out with your login. |
+| **Old copy trace** | Shown while traces of a much older copy are there. See [Installing and Updating](Installing-and-Updating#older-copies). |
+
+The report holds the page's address, your browser's name and version, and what the script keeps for the profile on screen and for your own account. Other profiles you opened are counted, not listed.
