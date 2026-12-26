@@ -27,7 +27,7 @@ The top of the popover is a card over a picture: one of the user's own best Gene
 - **their character** and the work the character is from, each a link to the user's uploads of it (see below);
 - a bar of their uploads by **rating**;
 - **how much the character is theirs**. For a signature character, their uploads out of all of the character's posts on Danbooru, in percent and in numbers. For a main character, the share of the user's uploads that are of the character; without either, the share that is their most uploaded copyright ("≈" when it is an estimate, for a user of more than 5,000 uploads you have not synced);
-- **badges** for their signature character, when they have earned any (see below);
+- **badges** for their signature character and for original works, when they have earned any (see below);
 - a small line of their **uploads a month**, from their first upload to now.
 
 ### Which character is shown
@@ -44,11 +44,13 @@ The work beside a signature or main character is the copyright on most of the us
 
 ### Badges
 
-A user with a **signature** character can have up to three badges under the lines about them. A main character earns none.
+A user can have up to four badges under the lines about them. Three are for their **signature** character; a main character earns none. **Original** needs neither.
 
 | Badge | What it is for |
 |---|---|
-| Crown, **Major** | The signature character has 10,000 posts or more on Danbooru. |
+| Crown, **Major** (blue and gold) | The signature character has 10,000 posts or more on Danbooru. |
+| Crown, **Self-made** (black, colours flowing through it) | The same, and half or more of those posts are the user's own uploads. It takes Major's place. |
+| Pen nib, **Original** (yellowed paper) | The user has 1,000 uploads or more of original works (the copyright `original`), and they are 25% or more of all their uploads. It has no tiers. |
 | Star, **500+** to **10K+** | How many uploads of the signature character the user has. |
 | Two heads, **5+** to **100+** | How many candidates for signature character the user has: characters with 100 uploads or more that are 10% or more of the character's posts on Danbooru, less for a character with more than 1,000 posts ([the shares](Dashboard-Widgets#signature-characters)). |
 
@@ -64,11 +66,11 @@ The signature character is the one named on the card. Only that one counts for t
 | Diamond | 7,000 | 70 | A glow, and a colour that flows through it |
 | Master | 10,000 | 100 | The same, the glow breathing, with embers rising |
 
-Hover a badge, or tap it on a phone, for the exact number and what the next tier takes. With your system's "reduce motion" setting on, the badges stand still.
+Hover a badge, or tap it on a phone, for the exact numbers and what it or the next tier takes. With your system's "reduce motion" setting on, the badges stand still.
 
 The heads are missing for a user of more than 5,000 uploads you have not synced: how many candidates they have is not known until you do.
 
-> Badges are new in v10.3.0. Since v10.4.0 a signature character with more than 1,000 posts takes less than 10% of them, so the heads can count more candidates and a Major badge takes fewer uploads.
+> Badges are new in v10.3.0. Since v10.4.0 a signature character with more than 1,000 posts takes less than 10% of them, so the heads can count more candidates and a Major badge takes fewer uploads. Self-made is new in v10.5.0, and Major, black and gold before, is blue and gold since then. Original is new in v10.5.1.
 
 For a user whose uploads are synced in your browser, the card is counted from those and sends one request at most, for the picture, and up to four more for the characters' post counts when the dashboard has not been opened that day. Otherwise it asks Danbooru. Logged out, the monthly line says it needs a login: Danbooru's reports do.
 
