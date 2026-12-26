@@ -35,7 +35,7 @@ The top of the popover is a card over a picture: one of the user's own best Gene
 | The line says | When |
 |---|---|
 | **Signature** | The first of [Signature Characters](Dashboard-Widgets#signature-characters): the character whose posts on Danbooru are in large part this user's. |
-| **Main character** | The user has no signature character, but one makes up 15% or more of their uploads, with 100 uploads or more. Nobody uploads a tenth of the posts of a character as popular as Hatsune Miku, however many of their own uploads she is. [Signature Characters](Dashboard-Widgets#the-main-character) shows the same one. |
+| **Main character** | The user has no signature character, but one makes up 15% or more of their uploads, with 100 uploads or more. Hardly anybody uploads enough of a character as popular as Hatsune Miku to be listed (about 3% of some 150,000 posts), however many of their own uploads she is. [Signature Characters](Dashboard-Widgets#the-main-character) shows the same one. |
 | **Most uploaded** | Neither: the character and the copyright they upload most. |
 
 The work beside a signature or main character is the copyright on most of the user's uploads of that character, and the part of a series rather than the series when both are on them ("Firefly · honkai: star rail"). It is all there before you sync the user's uploads too.
@@ -50,7 +50,7 @@ A user with a **signature** character can have up to three badges under the line
 |---|---|
 | Crown, **Major** | The signature character has 10,000 posts or more on Danbooru. |
 | Star, **500+** to **10K+** | How many uploads of the signature character the user has. |
-| Two heads, **5+** to **100+** | How many candidates for signature character the user has: characters with 100 uploads or more that are 10% or more of the character's posts on Danbooru. |
+| Two heads, **5+** to **100+** | How many candidates for signature character the user has: characters with 100 uploads or more that are 10% or more of the character's posts on Danbooru, less for a character with more than 1,000 posts ([the shares](Dashboard-Widgets#signature-characters)). |
 
 The signature character is the one named on the card. Only that one counts for the crown and the star, however many candidates there are. The star and the heads share seven tiers, each with its own colours, and from Platinum on an effect:
 
@@ -68,7 +68,7 @@ Hover a badge, or tap it on a phone, for the exact number and what the next tier
 
 The heads are missing for a user of more than 5,000 uploads you have not synced: how many candidates they have is not known until you do.
 
-> Badges are new in v10.3.0.
+> Badges are new in v10.3.0. Since v10.4.0 a signature character with more than 1,000 posts takes less than 10% of them, so the heads can count more candidates and a Major badge takes fewer uploads.
 
 For a user whose uploads are synced in your browser, the card is counted from those and sends one request at most, for the picture, and up to four more for the characters' post counts when the dashboard has not been opened that day. Otherwise it asks Danbooru. Logged out, the monthly line says it needs a login: Danbooru's reports do.
 
